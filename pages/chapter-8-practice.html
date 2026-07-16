@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تدريب — الفصل 8 | BMN503</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-active="ch8">
+
+<div class="topbar">
+  <div class="brand"><img src="../assets/img/support-channel-logo.png" alt="" class="brand-logo"> BMN503</div>
+  <nav><button id="sidebar-toggle">☰ الفصول</button></nav>
+</div>
+
+<div class="page-shell">
+  <div class="sidebar-mount" id="app-sidebar" data-base="../"></div>
+
+  <div class="main-col">
+    <div class="lesson-header">
+      <div class="wrap">
+        <div class="eyebrow">تدريب ومراجعة — الفصل الثامن</div>
+        <h1>آليات التنسيق والأجزاء الأساسية في المنظمة</h1>
+        <p>بطاقات فلاش للمصطلحات، أسئلة متنوعة بإمكانك تعيدها قد ما بدك، وحالة عملية واقعية.</p>
+      </div>
+    </div>
+
+    <div class="wrap content">
+      <div class="block">
+        <h2><span class="idx">🗂️</span> بطاقات فلاش — اضغط على البطاقة لتقلبها</h2>
+        <div id="flash-mount"></div>
+      </div>
+
+      <div class="block">
+        <h2><span class="idx">✏️</span> تمارين متنوعة</h2>
+        <div id="quiz-container"></div>
+      </div>
+
+      <div class="block">
+        <h2><span class="idx">📌</span> حالة عملية</h2>
+        <div id="case-study-mount"></div>
+      </div>
+
+      <div class="next-actions">
+        <a href="chapter-8-lesson.html" class="btn btn-ghost">رجوع للدرس</a>
+        <a href="chapter-9-lesson.html" class="btn btn-primary">الفصل التالي ←</a>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+      <div class="footer-brand">Support Channel</div>
+      <div class="footer-links">
+        <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+        <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+        <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+      </div>
+      <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+    </footer>
+  </div>
+</div>
+
+<script src="../assets/app.js"></script>
+<script src="../assets/data/ch8-flashcards.js"></script>
+<script src="../assets/data/ch8-questions.js"></script>
+<script>
+renderFlashcards("flash-mount", CH8_FLASHCARDS);
+renderQuiz("quiz-container", CH8_POOL);
+renderCaseStudy("case-study-mount", {
+  title: "ما الذي يجب على المدراء التنفيذيين تعلمه من شركة آبل؟",
+  scenario: "NASA بتحاول ترسل إنسان للقمر لأول مرة، والمهمة معقدة والمعرفة بتتوضح تدريجيًا أثناء العمل.",
+  question: "أي آلية تنسيق الأنسب هون؟",
+  options: ["التكيف المتبادل", "الإشراف المباشر", "التقييس"],
+  answerIndex: 0,
+  explanation: "هذا المثال مذكور بالمقرر حرفيًا لوصف التكيف المتبادل في أعقد الأعمال."
+});
+</script>
+</body>
+</html>

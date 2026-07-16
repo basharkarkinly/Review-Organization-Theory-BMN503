@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الامتحان الشامل + أسئلة جديدة | BMN503</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-active="finalexam">
+
+<div class="topbar">
+  <div class="brand"><img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"> BMN503</div>
+  <nav><button id="sidebar-toggle">☰ الفصول</button></nav>
+</div>
+
+<div class="page-shell">
+  <div class="sidebar-mount" id="app-sidebar" data-base="../"></div>
+
+  <div class="main-col">
+    <div class="lesson-header">
+      <div class="wrap">
+        <div class="eyebrow">مراجعة نهائية</div>
+        <h1>الامتحان الشامل + أسئلة جديدة</h1>
+        <p>قسمين منفصلين: امتحان شامل بكل أسئلة الدورات الامتحانية السابقة الموجودة فعليًا (131 سؤال)، وقسم مستقل لأسئلة إضافية جديدة (15 سؤال) من إعداد الذكاء الاصطناعي لتعميق الفهم.</p>
+      </div>
+    </div>
+
+    <div class="wrap content">
+
+      <div class="disclaimer-banner" style="margin-top:0;">
+        <span class="ico">⚠️</span>
+        <span>هاي أداة <b>مراجعة وتدريب</b> بس — الهدف إنك تتأكد وين نقاط ضعفك قبل الامتحان الحقيقي، مو إنها تغنيك عن قراءة الملخص والمقرر كاملاً.</span>
+      </div>
+
+      <div class="block" id="section-past">
+        <h2><span class="idx">📝</span> القسم الأول — الامتحان الشامل (من أسئلة الدورات السابقة فعليًا)</h2>
+        <p>131 سؤال، بصيغتين بس: اختيار من متعدد أو صح/خطأ — مأخوذة ومدمجة (بعد حذف التكرار) من ملفات الدورات الامتحانية الحقيقية يلي رفعتها. مرتبة عشوائيًا وبتقدر تعيدها قد ما بدك.</p>
+        <div id="past-quiz-container"></div>
+      </div>
+
+      <div class="block" id="section-new" style="border-top:3px solid var(--teal); padding-top:26px;">
+        <h2><span class="idx">✨</span> القسم الثاني — أسئلة جديدة (غير موجودة بالدورات السابقة)</h2>
+        <div class="callout">
+          <span class="tag">ملاحظة مهمة</span>
+          <p>هاي الأسئلة <b>مو من ملفات الدورات السابقة</b> — هي أسئلة إضافية من إعدادي (الذكاء الاصطناعي) لتعميق فهمك وربط المفاهيم بين الفصول المختلفة. لا تعتبرها مصدر رسمي متوقع بالامتحان، هي فقط لتوسيع تفكيرك.</p>
+        </div>
+        <div id="new-quiz-container"></div>
+      </div>
+
+      <div class="next-actions">
+        <a href="../index.html" class="btn btn-primary">رجوع لخارطة المقرر</a>
+        <a href="quick-reference.html" class="btn btn-teal">🎮 لعبة وصل المفكرين</a>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <img src="../assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+      <div class="footer-brand">Support Channel</div>
+      <div class="footer-links">
+        <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+        <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+        <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+      </div>
+      <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+    </footer>
+  </div>
+</div>
+
+<script src="../assets/app.js"></script>
+<script src="../assets/data/final-exam-questions.js"></script>
+<script src="../assets/data/new-questions.js"></script>
+<script>
+renderQuiz("past-quiz-container", FINAL_EXAM_POOL);
+renderQuiz("new-quiz-container", NEW_QUESTIONS_POOL);
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<!--
+    تم تصميم هذه الدورة التدريبية من قبل:
+    Bashar Karkinly لصالح قناة Support Channel
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMN503 — نظرية المنظمة — منصة المراجعة والتدريب</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-active="home">
+
+<div class="topbar">
+  <div class="brand"><img src="assets/img/support-channel-logo.png" alt="Support Channel" class="brand-logo"> BMN503 — نظرية المنظمة</div>
+  <nav>
+    <button id="sidebar-toggle">☰ الفصول</button>
+  </nav>
+</div>
+
+<div class="page-shell">
+  <div class="sidebar-mount" id="app-sidebar" data-base=""></div>
+
+  <div class="main-col">
+    <section class="hero">
+      <div class="wrap-wide hero-inner">
+        <div style="flex:1; min-width:280px;">
+          <h1>راجع نظرية المنظمة — فصل فصل، بلا ضغط</h1>
+          <p class="lead">
+            ملخّص المقرر (10 فصول) بأسلوب تفاعلي: شرح مبسّط، بطاقات فلاش للمصطلحات، حالات عملية واقعية،
+            لعبة وصل المفكرين والمدارس الفكرية، وتمارين متنوعة بإمكانك تعيدها قد ما بدك.
+            كل الفصول مفتوحة من الأول — تنقّل بالترتيب يلي بيريحك.
+          </p>
+          <div class="cta-row">
+            <a href="pages/chapter-1-lesson.html" class="btn btn-primary">ابدأ من الفصل الأول</a>
+            <a href="#chapters" class="btn btn-ghost">شوف كل الفصول</a>
+            <a href="pages/final-exam.html" class="btn btn-teal">📝 الامتحان الشامل (131 سؤال)</a>
+            <a href="pages/quick-reference.html" class="btn btn-ghost">🎮 لعبة وصل المفكرين</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap-wide" style="padding-top:26px;">
+      <div class="disclaimer-banner">
+        <span class="ico">⚠️</span>
+        <span><b>هاي منصة مراجعة ومساعدة على الفهم والتدريب فقط</b> — مبنية على ملخص المقرر وبنك أسئلة من دورات سابقة.
+        هي <b>لا تغني إطلاقًا</b> عن قراءة المقرر الكامل والملخص الرسمي بشكل جدّي قبل الامتحان. استخدمها لتراجع وتتدرب،
+        مو كمصدر وحيد للدراسة.</span>
+      </div>
+    </div>
+
+    <div class="wrap-wide" id="chapters">
+      <div class="section-title">
+        <h2>فصول المقرر</h2>
+        <span class="hint">كل الفصول متاحة من غير أي ترتيب إجباري</span>
+      </div>
+      <div class="chapters-grid" id="chapters-grid"></div>
+    </div>
+
+    <footer class="site-footer">
+      <img src="assets/img/support-channel-logo.png" alt="Support Channel" class="footer-logo">
+      <div class="footer-brand">Support Channel</div>
+      <div class="footer-links">
+        <a href="https://t.me/karkinlysupportchannel" target="_blank" rel="noopener">📢 قناة التلغرام</a>
+        <a href="https://t.me/karkinlySupportGroup" target="_blank" rel="noopener">💬 غروب النقاش</a>
+        <a href="https://t.me/SVU_BSCM_BOT" target="_blank" rel="noopener">🎥 بوت المحاضرات المسجلة</a>
+      </div>
+      <div>منصة دراسة تفاعلية · مبنية فوق ملخص BMN503 وبنك أسئلة الدورات الحقيقي</div>
+      <div class="copyright">كلن ع تلغرام 🔵 · جميع الحقوق محفوظة لقناة Support Channel</div>
+    </footer>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+<script>
+  const chapters = CHAPTERS.map(ch => ({...ch, href: `pages/chapter-${ch.num}-lesson.html`}));
+  renderChapterGrid("chapters-grid", chapters);
+</script>
+</body>
+</html>
