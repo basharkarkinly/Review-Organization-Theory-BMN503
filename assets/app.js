@@ -477,3 +477,25 @@ function renderChapterGrid(gridId, chapters){
 }
 
 document.addEventListener("DOMContentLoaded", renderSidebar);
+
+/* ===== Support Channel: التعليقات ===== */
+(function () {
+  var COURSE_ID = "BMN503";                              // ← غيّره لكل مقرر
+  var HUB = "https://basharkarkinly.github.io/BSCM_Hub/";
+  var m = location.pathname.match(/chapter-(\d+)-lesson\.html$/);
+  if (!m) return;
+  function mount() {
+    var host = document.createElement("div");
+    host.style.cssText = "margin:28px 0";
+    var next = document.querySelector(".next-actions");
+    var content = document.querySelector(".wrap.content");
+    if (next && next.parentNode) next.parentNode.insertBefore(host, next);
+    else if (content) content.appendChild(host);
+    else return;
+    var s = document.createElement("script");
+    s.src = HUB + "assets/comments.js";
+    s.onload = function () { SCComments.mount(host, { course_id: COURSE_ID, chapter_id: m[1], lazy: true }); };
+    document.head.appendChild(s);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
+})();
